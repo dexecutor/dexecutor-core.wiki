@@ -1,3 +1,8 @@
+Dexecutor is a very light weight framework to execute dependent tasks in a reliable way, to do this it provides the minimal API. 
+
+1. An API to add nodes in the graph (addDependency, addIndependent, addAsDependencyToAllLeafNodes) 
+2. and the other to execute the nodes in order. 
+
 ## Install Dexecutor
 ### Maven
 ````
