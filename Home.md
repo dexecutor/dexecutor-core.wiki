@@ -1,4 +1,5 @@
 ## Install Dexecutor
+### Maven
 ````
 <dependency>
   <groupId>com.github.dexecutor</groupId>
@@ -6,6 +7,7 @@
   <version>0.0.1</version>
 </dependency>
 ````
+Refer [this](http://search.maven.org/#artifactdetails%7Ccom.github.dexecutor%7Cdependent-tasks-executor%7C0.0.2%7C) for other options/build tools
 ## Usage
 Lets take a look at an example, here is the content of `DefaultDependentTasksExecutorIntegrationTest`, which would help you understand the API
    
