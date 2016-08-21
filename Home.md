@@ -65,7 +65,7 @@ As can be seen above, `DefaultDependentTasksExecutorIntegrationTest` requires tw
 
 ##There are two phases
 
-1. Graph construction: When you say `executor.addDependency(1, 2)` it means tasks `1` should finish before task `2`can start, `executor.addIndependent(11)` means neither task `11` depend on any task nor any other task depend on task `11`.
+1. **Graph construction**: When you say `executor.addDependency(1, 2)` it means tasks `1` should finish before task `2`can start, `executor.addIndependent(11)` means neither task `11` depend on any task nor any other task depend on task `11`.
 
 ```
     executor.addDependency(1, 2);
@@ -86,7 +86,7 @@ As can be seen above, `DefaultDependentTasksExecutorIntegrationTest` requires tw
 Which would generate the following graph
 
 ![Dependent Tasks Graph](http://s29.postimg.org/fhnct6wjr/dependent_tasks_graph.png)
-2. Tasks execution
+2. **Tasks execution**
     
 	executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
    
