@@ -1,1 +1,6 @@
-## Under Construction
+** Features
+
+* As of now, there is no other open source library which provides this functionality.
+* Ultra light weight (0.0.2 is just 29 KB)
+* Ultra Fast
+* Retry Logic supported
