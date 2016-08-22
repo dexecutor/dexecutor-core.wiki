@@ -4,3 +4,4 @@
 * Ultra light weight (0.0.2 is just 29 KB)
 * Ultra Fast
 * Retry Logic supported
+* Good test coverage to keep you safe from harm
