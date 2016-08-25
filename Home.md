@@ -1,4 +1,4 @@
-Dexecutor is a very light weight framework to execute dependent tasks in a reliable way, to do this it provides the minimal API. 
+Dexecutor is a very light weight framework to execute dependent/Independent tasks in a reliable way, to do this it provides the minimal API. 
 
 1. An API to add nodes in the graph (addDependency, addIndependent, addAsDependentOnAllLeafNodes, addAsDependencyToAllInitialNodes Later two are the hybrid version of the first two) 
 2. and the other to execute the nodes in order. 
