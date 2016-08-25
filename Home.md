@@ -20,8 +20,9 @@ Lets take a look at an example, here is the content of `DefaultDependentTasksExe
 	@Test
 	public void testDependentTaskExecution() {
 
-		DefaultDependentTasksExecutor<Integer> executor = newTaskExecutor();
+		DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
 
+        executor.addDependency(1, 2);
         executor.addDependency(1, 2);
         executor.addDependency(1, 3);
         executor.addDependency(3, 4);
@@ -37,31 +38,37 @@ Lets take a look at an example, here is the content of `DefaultDependentTasksExe
         executor.addDependency(13, 14);
         executor.addIndependent(11);
 
-        executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+        StringWriter writer = new StringWriter();
+		executor.print(writer);
+		System.out.println(writer);
+
+		executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+        System.out.println("*** Done ***");
 	}
 
-	private DefaultDependentTasksExecutor<Integer> newTaskExecutor() {
-		return new DefaultDependentTasksExecutor<Integer>(newExecutor(), new SleepyTaskProvider<Integer>());
+	private DefaultDependentTasksExecutor<Integer, Integer> newTaskExecutor() {
+		return new DefaultDependentTasksExecutor<Integer, Integer>(newExecutor(), new SleepyTaskProvider());
 	}
 
 	private ExecutorService newExecutor() {
-		return Executors.newCachedThreadPool();
+		return Executors.newFixedThreadPool(ThreadPoolUtil.ioIntesivePoolSize());
 	}
 
-	private static class SleepyTaskProvider<T> implements TaskProvider<T> {
+	private static class SleepyTaskProvider implements TaskProvider<Integer, Integer> {
 
-		public Task provid(T id) {
+		public Task<Integer, Integer> provid(final Integer id) {
 
-			return new Task() {
+			return new Task<Integer, Integer>() {
 
-				public void execute() {
+				public Integer execute() {
 					try {
 						Thread.sleep(500);
 					} catch (InterruptedException e) {
 						e.printStackTrace();
 					}
+					return id;
 				}
-			};
+			};			
 		}		
 	}
 
