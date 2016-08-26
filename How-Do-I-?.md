@@ -164,6 +164,61 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### How do I execute tasks conditionally based on the result of parent task(s)?
 
+Override [TaskProvider.Task.shouldExecute](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.Task.html#shouldExecute(com.github.dexecutor.executor.ExecutionResults)) method, as shown below
+
+```java
+@Test
+public void testDependentTaskExecution() {
+
+    DefaultDependentTasksExecutor<String, String> executor = newTaskExecutor();
+
+    executor.addDependency("A", "B");
+    executor.addIndependent("C");
+
+    executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+
+}
+
+private DefaultDependentTasksExecutor<String, String> newTaskExecutor() {
+    return new DefaultDependentTasksExecutor<String, String>(newExecutor(), new SleepyTaskProvider());
+}
+
+private ExecutorService newExecutor() {
+    return Executors.newFixedThreadPool(ThreadPoolUtil.ioIntesivePoolSize());
+}
+
+private static class SleepyTaskProvider implements TaskProvider<String, String> {
+
+    public Task<String, String> provid(final String id) {
+
+        return new Task<String, String>() {
+
+            @Override
+            public String execute() {
+                try {
+                    //Perform some task
+                    Thread.sleep(500);
+                } catch (InterruptedException e) {
+                    e.printStackTrace();
+                }
+                String result = id + "processed";
+                return result;
+            }
+
+            @Override
+            public boolean shouldExecute(ExecutionResults<String, String> parentResults) {
+                ExecutionResult<String, String> firstParentResult = parentResults.getFirst();
+                //Do some logic with parent result
+                if ("B".equals(id) && firstParentResult.isSkipped() && firstParentResult.getResult() == "No") {
+                    return false;
+                }
+                return true;
+            }
+        };          
+    }
+
+}
+```
 
 
 
