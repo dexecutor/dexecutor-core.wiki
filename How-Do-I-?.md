@@ -38,6 +38,21 @@ Here is the code snippet
 
 ### How do I run tasks sequentially ?
 
+```java
+    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+
+    executor.addDependency(1, 2);
+    executor.addDependency(2, 3);
+    executor.addDependency(3, 4);
+    executor.addDependency(4, 5);
+
+    executor.execute(ExecutionBehavior.TERMINATING);
+```
+The above code would generate the following graph
+```
+   1--2--3--4--5
+```
+
 
 ### How do I run tasks Parallelly?
 
