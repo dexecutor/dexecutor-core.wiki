@@ -79,7 +79,33 @@ Which means tasks #1,#2,#3 and #4 all would run in parallel independently
 
 ### How do I run tasks sequentially/Parallelly?
 
+Use combination of [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutor.html#addIndependent(T)) 
+and [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutor.html#addDependency(T,%20T)) methods
 
+```java
+    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+
+        executor.addDependency(1, 2);
+        executor.addDependency(1, 2);
+        executor.addDependency(1, 3);
+        executor.addDependency(3, 4);
+        executor.addDependency(3, 5);
+        executor.addDependency(3, 6);
+        
+        executor.addDependency(2, 7);
+        executor.addDependency(2, 9);
+        executor.addDependency(2, 8);
+        executor.addDependency(9, 10);
+        executor.addDependency(12, 13);
+        executor.addDependency(13, 4);
+        executor.addDependency(13, 14);
+        executor.addIndependent(11);
+
+       executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+```
+
+This would generate the following graph
+![](https://camo.githubusercontent.com/5baea78938cb782f8300cdd2d2275995988080f1/687474703a2f2f7332392e706f7374696d672e6f72672f66686e637436776a722f646570656e64656e745f7461736b735f67726170682e706e67)
 
 ### How do I continue on tasks errors?
 
