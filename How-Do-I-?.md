@@ -154,10 +154,11 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### How do I provide custom Validator ?
 
+Set [DependentTasksExecutorConfig.setValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutorConfig.html#setValidator(com.github.dexecutor.executor.graph.Validator)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)) to create dexecutor
 
 ### How do I provide custom Traversar?
 
-Set [DependentTasksExecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutorConfig.html#setTraversar(com.github.dexecutor.executor.graph.Traversar)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig))
+Set [DependentTasksExecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutorConfig.html#setTraversar(com.github.dexecutor.executor.graph.Traversar)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)) to create dexecutor
 
 ### While having retry logic, How do I make sure when to consider errors?
 
