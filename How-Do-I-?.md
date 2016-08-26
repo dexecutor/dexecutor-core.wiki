@@ -3,7 +3,7 @@
 You can create an instance of [Dexecutor](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html) simply by providing two instances.
 
 1. [ExecutorService](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ExecutorService.html) : All the tasks would be urn using this concurrent service.
-2. [TaskProvider](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.html) : When it comes to task execution, Dexecutor would consult _TaskProvider _to provide a task to be executed.
+2. [TaskProvider](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.html) : When it comes to task execution, Dexecutor would consult _TaskProvider_ to provide a task to be executed.
 
 ### How do I run tasks sequentially ?
 
