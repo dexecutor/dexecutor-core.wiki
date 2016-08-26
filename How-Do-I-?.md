@@ -50,13 +50,30 @@ Here is the code snippet
 ```
 The above code would generate the following graph
 ```
-   1--2--3--4--5
+   => 1--2--3--4--5
 ```
-
+Which means task#1 would start first, once it finishes task#2 would start, once it finishes task#3 would start and so on...
 
 ### How do I run tasks Parallelly?
 
+```java
+    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
 
+    executor.addIndependent(1);
+    executor.addIndependent(2);
+    executor.addIndependent(3);
+    executor.addIndependent(4);
+
+    executor.execute(ExecutionBehavior.TERMINATING);
+```
+The above code would generate the following graph
+```
+   => 1
+   => 2
+   => 3
+   => 4
+```
+Which means tasks #1,#2,#3 and #4 all would run in parallel independently
 
 ### How do I run tasks sequentially/Parallelly?
 
