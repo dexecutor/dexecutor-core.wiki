@@ -1,5 +1,10 @@
 ### How do Create an instance of Dexecutor ?
 
+You can create an instance of [Dexecutor](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html) simply by providing two instances.
+
+1. [ExecutorService](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ExecutorService.html) : 
+2. [TaskProvider](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.html) :
+
 ### How do I run tasks sequentially ?
 
 ### How do I run tasks Parallelly?
