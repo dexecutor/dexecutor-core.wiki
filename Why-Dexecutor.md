@@ -6,3 +6,4 @@
 * Retry Logic supported
 * Good test coverage to keep you safe from harm
 * Available in maven central
+* Good amount of documentation
