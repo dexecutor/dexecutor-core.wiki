@@ -111,15 +111,33 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### How do I continue on tasks errors?
 
+```java
+    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+                   :
+                   :
+    executor.execute(ExecutionBehavior.NON_TERMINATING);
 
+```
 
 ### How do I stop on task errors?
 
+```java
+    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+                   :
+                   :
+    executor.execute(ExecutionBehavior.TERMINATING);
 
+```
 
 ### How do I retry task execution?
 
+```java
+    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+                   :
+                   :
+    executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
 
+```
 
 ### While having retry logic, How do I make sure when to consider errors?
 
