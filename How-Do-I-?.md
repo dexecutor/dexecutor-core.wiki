@@ -1,11 +1,11 @@
-### How do Create an instance of Dexecutor ?
+### How do I Create an instance of Dexecutor ?
 
 You can create an instance of [Dexecutor](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html) simply by providing two instances.
 
 1. [ExecutorService](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ExecutorService.html) : All the tasks would be urn using this concurrent service.
 2. [TaskProvider](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.html) : When it comes to task execution, Dexecutor would consult _TaskProvider_ to provide a task to be executed.
 
-Other non mandatory parameters are [Validator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/Validator.html) and [Traversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/Traversar.html)
+Other non mandatory parameters are [Validator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/Validator.html) (Defaults to [CyclicValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/CyclicValidator.html)) and [Traversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/Traversar.html) (Defaults to [LevelOrderTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/LevelOrderTraversar.html))
 
 ### How do I run tasks sequentially ?
 
