@@ -107,7 +107,7 @@ and [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/a
 This would generate the following graph
 ![](https://camo.githubusercontent.com/5baea78938cb782f8300cdd2d2275995988080f1/687474703a2f2f7332392e706f7374696d672e6f72672f66686e637436776a722f646570656e64656e745f7461736b735f67726170682e706e67)
 
-This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishes its dependent tasks would kick off
+This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishes its dependent tasks would kick off, for  example once task#1 finishes, its dependent tasks #2 and  #3 would kick off
 
 ### How do I continue on tasks errors?
 
