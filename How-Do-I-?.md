@@ -157,6 +157,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### How do I provide custom Traversar?
 
+Set [DependentTasksExecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutorConfig.html#setTraversar(com.github.dexecutor.executor.graph.Traversar)) with your custom implementation
 
 ### While having retry logic, How do I make sure when to consider errors?
 
