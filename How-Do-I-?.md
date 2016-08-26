@@ -139,6 +139,25 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ```
 
+
+### How do I print the graph ?
+
+```java
+    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+                   :
+                   :
+    StringWriter writer = new StringWriter();
+    executor.print(writer);
+    System.out.println(writer);  
+
+```
+
+### How do I provide custom Validator ?
+
+
+### How do I provide custom Traversar?
+
+
 ### While having retry logic, How do I make sure when to consider errors?
 
 
@@ -146,12 +165,5 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 ### How do I execute tasks conditionally based on the result of parent task(s)?
 
 
-### How do I print the graph ?
-
-
-### How do I provide custom Validator ?
-
-
-### How do I provide custom Traversar?
 
 
