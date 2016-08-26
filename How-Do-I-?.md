@@ -37,6 +37,7 @@ Here is the code snippet
 ```
 
 ### How do I run tasks sequentially ?
+Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutor.html#addDependency(T,%20T)) method
 
 ```java
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
