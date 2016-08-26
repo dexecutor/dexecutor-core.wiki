@@ -160,7 +160,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### While having retry logic, How do I make sure when to consider errors?
 
-
+Consider [TaskProvider.Task.shouldConsiderExecutionError](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.Task.html#shouldConsiderExecutionError()) method
 
 ### How do I execute tasks conditionally based on the result of parent task(s)?
 
