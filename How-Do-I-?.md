@@ -7,6 +7,7 @@ You can create an instance of [Dexecutor](https://dexecutor.github.io/current/ap
 
 Other non mandatory parameters are [Validator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/Validator.html) (Defaults to [CyclicValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/CyclicValidator.html)) and [Traversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/Traversar.html) (Defaults to [LevelOrderTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/graph/LevelOrderTraversar.html))
 
+Here is the code snippet
 ```java
    private DefaultDependentTasksExecutor<Integer, Integer> newTaskExecutor() {
 		return new DefaultDependentTasksExecutor<Integer, Integer>(newExecutor(), new SleepyTaskProvider());
