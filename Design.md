@@ -3,5 +3,25 @@ Dexecutor Works with 5 components, of which 2 has to be provided by client (Exec
 
 ![Dexecutor Level 0](https://s22.postimg.org/ci8mv9yb5/dexecutor_level_zero.png)
 
+### Graph
+
+TODO
+
+### Task Provider
+
+TODO
+
+### Executor Service
+
+TODO
+
+### Validator
+
+TODO
+
+### Traversar
+
+TODO
+
 ## Level 1
 ![Dexecutor Level One](https://s21.postimg.org/o6hdxgx2v/dexecutor_level_one.png)
