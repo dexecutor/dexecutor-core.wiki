@@ -34,3 +34,6 @@ A Traversar comes handy if would like to see how the graph is constructed, for e
 Clients would be directly/indirectly interacting with this components through Dexecutor API 
 
 ![Dexecutor Level One](https://s6.postimg.org/gy49u1o9d/dexecutor_level_one.png)
+
+Here is simplified process
+[![Dexecutor Sequence  I.png](https://s6.postimg.org/6pbso807l/Dexecutor_Sequence_I.png)](https://postimg.org/image/jgpyuq9zh/)
