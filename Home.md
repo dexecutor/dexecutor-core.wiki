@@ -99,7 +99,8 @@ As can be seen above, `DefaultDependentTasksExecutorIntegrationTest` requires tw
 ```
 Which would generate the following graph
 
-![Dependent Tasks Graph](http://s29.postimg.org/fhnct6wjr/dependent_tasks_graph.png)
+[![dexecutor-graph.png](https://s6.postimg.org/7wubu6fpt/dexecutor_graph.png)](https://postimg.org/image/9onap2z2l/)
+
 2. **Tasks execution**
     
 	executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
