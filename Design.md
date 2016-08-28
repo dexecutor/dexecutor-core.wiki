@@ -5,7 +5,8 @@ Dexecutor Works with **5** components, of which **2** has to be provided by clie
 
 ### Graph
 
-TODO
+#### A Node
+![Dexecutor Node](https://s14.postimg.org/lqbpycn9t/dexecutor_node.png)
 
 ### Task Provider
 
