@@ -20,7 +20,7 @@ After the graph construction is done, when it comes to tasks execution, Dexecuto
 
 ### Executor Service
 
-TODO
+Java Executor Service would be used by Dexecutor schedule tasks execution, and it has to be provided by Client
 
 ### Validator
 
