@@ -50,9 +50,9 @@ Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/a
     executor.execute(ExecutionBehavior.TERMINATING);
 ```
 The above code would generate the following graph
-```
-   => 1--2--3--4--5
-```
+
+[![dexecutor-sequential-graph.png](https://s6.postimg.org/mq8zexngx/dexecutor_sequential_graph.png)](https://postimg.org/image/nfrrrao0d/)
+
 Which means task#1 would start first, once it finishes task#2 would start, once it finishes task#3 would start and so on...
 
 ### How do I run tasks Parallelly?
