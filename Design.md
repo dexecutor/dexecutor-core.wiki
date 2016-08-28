@@ -31,4 +31,5 @@ A Validator validates the graph for correctness after its construction, for exam
 A Traversar comes handy if would like to see how the graph is constructed, for example you would do level order traversal to print the graph
 
 ## Level 1
+Clients would be directly/indirectly interacting with this components through Dexecutor API 
 ![Dexecutor Level One](https://s6.postimg.org/gy49u1o9d/dexecutor_level_one.png)
