@@ -24,11 +24,11 @@ Java Executor Service would be used by Dexecutor schedule tasks execution, and i
 
 ### Validator
 
-TODO
+A Validator validates the graph for correctness after its construction, for example checking for cyclic relationship.
 
 ### Traversar
 
-TODO
+A Traversar comes handy if would like to see how the graph is constructed, for example you would do level order traversal to print the graph
 
 ## Level 1
 ![Dexecutor Level One](https://s21.postimg.org/o6hdxgx2v/dexecutor_level_one.png)
