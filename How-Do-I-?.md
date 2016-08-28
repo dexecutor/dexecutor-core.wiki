@@ -69,12 +69,9 @@ Use [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/
     executor.execute(ExecutionBehavior.TERMINATING);
 ```
 The above code would generate the following graph
-```
-   => 1
-   => 2
-   => 3
-   => 4
-```
+
+[![dexecutor-parallel-graph.png](https://s6.postimg.org/uk9l0bv9t/dexecutor_parallel_graph.png)](https://postimg.org/image/761loedcd/)
+
 Which means tasks #1,#2,#3 and #4 all would run in parallel independently
 
 ### How do I run tasks sequentially/Parallelly?
