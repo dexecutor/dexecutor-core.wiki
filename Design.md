@@ -12,11 +12,11 @@ A graph is a collection of nodes with edges describing relationship among them
 A node has a set of incoming and outgoing edges
 ![Dexecutor Node](https://s14.postimg.org/lqbpycn9t/dexecutor_node.png)
 
-Graph is used by dexecutor to represent task relationship and dependencies among tasks, to do this Dexecutor uses very minimal information (Unique ID)  to construct nodes.
+Graph is used by Dexecutor to represent task relationship and dependencies among tasks, to do this Dexecutor uses very minimal information (Unique ID)  to construct nodes.
 
 ### Task Provider
 
-TODO
+After the graph construction is done, when it comes to tasks execution, Dexecutor would consult TaskProvider to fetch the task and execute at that time.
 
 ### Executor Service
 
