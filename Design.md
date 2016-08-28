@@ -37,3 +37,7 @@ Clients would be directly/indirectly interacting with this components through De
 
 Here is simplified process
 [![Dexecutor Sequence  I.png](https://s6.postimg.org/6pbso807l/Dexecutor_Sequence_I.png)](https://postimg.org/image/jgpyuq9zh/)
+
+Here is little more detailed one
+
+[![Dexecutor Sequence II.png](https://s6.postimg.org/617jj0qvl/Dexecutor_Sequence_II.png)](https://postimg.org/image/p6asss5jh/)
