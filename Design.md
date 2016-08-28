@@ -5,7 +5,11 @@ Dexecutor Works with **5** components, of which **2** has to be provided by clie
 
 ### Graph
 
+A graph is a collection of nodes with edges describing relationship among them
+
 #### A Node
+
+A node has a set of incoming and outgoing edges
 ![Dexecutor Node](https://s14.postimg.org/lqbpycn9t/dexecutor_node.png)
 
 ### Task Provider
