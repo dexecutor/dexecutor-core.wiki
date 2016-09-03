@@ -19,9 +19,9 @@ Graph is used by Dexecutor to represent task relationship and dependencies among
 
 After the graph construction is done, when it comes to tasks execution, Dexecutor would consult TaskProvider to fetch the task and execute at that time.
 
-### Executor Service
+### Execution Engine
 
-Java Executor Service would be used by Dexecutor schedule tasks execution, and it has to be provided by Client
+Execution Engine is where the tasks would run, Default implementation works with Java's Executor Service, However it can be easily extended to run in any (distributed) environment, 
 
 ### Validator
 
