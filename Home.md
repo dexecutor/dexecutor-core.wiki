@@ -8,11 +8,11 @@ Dexecutor is a very light weight framework to execute dependent/Independent task
 ````
 <dependency>
   <groupId>com.github.dexecutor</groupId>
-  <artifactId>dependent-tasks-executor</artifactId>
-  <version>0.0.4</version>
+  <artifactId>dexecutor-core</artifactId>
+  <version>1.0.0</version>
 </dependency>
 ````
-Refer [this](http://search.maven.org/#artifactdetails%7Ccom.github.dexecutor%7Cdependent-tasks-executor%7C0.0.2%7C) for other options/build tools
+Refer [this](https://maven-badges.herokuapp.com/maven-central/com.github.dexecutor/dexecutor-core) for other options/build tools
 ## Usage
 Lets take a look at an example, here is the content of `DefaultDependentTasksExecutorIntegrationTest`, which would help you understand the API
    
