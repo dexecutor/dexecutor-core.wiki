@@ -37,7 +37,7 @@ Here is the code snippet
 ```
 
 ### How do I run tasks sequentially ?
-Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addDependency(T,%20T))) method
+Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addDependency(T,%20T)) method
 
 ```java
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
@@ -76,8 +76,8 @@ Which means tasks #1,#2,#3 and #4 all would run in parallel independently
 
 ### How do I run tasks sequentially/Parallelly?
 
-Use combination of [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutor.html#addIndependent(T)) 
-and [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutor.html#addDependency(T,%20T)) methods
+Use combination of [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addIndependent(T)) 
+and [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addDependency(T,%20T)) methods
 
 ```java
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
