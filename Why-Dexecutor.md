@@ -1,7 +1,7 @@
 ## Features
 
 * As of now, there is no other open source library which provides this functionality.
-* Ultra light weight (0.0.3 is just 26 KB)
+* Ultra light weight (1.0.0 is just 37 KB)
 * Ultra Fast
 * Retry Logic supported
 * Good test coverage to keep you safe from harm
