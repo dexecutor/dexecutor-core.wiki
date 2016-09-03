@@ -37,7 +37,7 @@ Here is the code snippet
 ```
 
 ### How do I run tasks sequentially ?
-Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutor.html#addDependency(T,%20T)) method
+Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addDependency(T,%20T))) method
 
 ```java
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
@@ -57,7 +57,7 @@ Which means task#1 would start first, once it finishes task#2 would start, once 
 
 ### How do I run tasks Parallelly?
 
-Use [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutor.html#addIndependent(T)) method
+Use [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addIndependent(T)) method
 ```java
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
 
