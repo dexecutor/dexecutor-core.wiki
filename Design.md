@@ -1,7 +1,8 @@
 ## Level 0
 Dexecutor Works with **5** components, of which **2** has to be provided by client _(Executor Service, Task Provider)_, **1** _(Graph)_ is internally created, and the rest of the **2** _(Traversar [for printing the graph] and Validator [for validating the constructed graph])_ are optional (Uses system default if not provided by client)
 
-![Dexecutor Level 0](https://s22.postimg.org/ci8mv9yb5/dexecutor_level_zero.png)
+[![Dexecutor Level 0](https://s6.postimg.org/lg715il8x/dexecutor_level_zero.png)](https://postimg.org/image/nxiscs559/)
+
 
 ### Graph
 
