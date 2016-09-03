@@ -152,19 +152,19 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### How do I provide custom Validator ?
 
-Set [DependentTasksExecutorConfig.setValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutorConfig.html#setValidator(com.github.dexecutor.executor.graph.Validator)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)) to create dexecutor
+Set [DependentTasksExecutorConfig.setValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutorConfig.html#setValidator(com.github.dexecutor.core.graph.Validator)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)) to create dexecutor
 
 ### How do I provide custom Traversar?
 
-Set [DependentTasksExecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DependentTasksExecutorConfig.html#setTraversar(com.github.dexecutor.executor.graph.Traversar)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.executor.DependentTasksExecutorConfig)) to create dexecutor
+Set [DependentTasksExecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutorConfig.html#setTraversar(com.github.dexecutor.core.graph.Traversar)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)) to create dexecutor
 
 ### While having retry logic, How do I make sure when to consider errors?
 
-Consider [TaskProvider.Task.shouldConsiderExecutionError](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.Task.html#shouldConsiderExecutionError()) method
+Consider [TaskProvider.Task.shouldConsiderExecutionError](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/TaskProvider.Task.html#shouldConsiderExecutionError()) method
 
 ### How do I execute tasks conditionally based on the result of parent task(s)?
 
-Override [TaskProvider.Task.shouldExecute](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/executor/TaskProvider.Task.html#shouldExecute(com.github.dexecutor.executor.ExecutionResults)) method, as shown below
+Override [TaskProvider.Task.shouldExecute](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/TaskProvider.Task.html#shouldExecute(com.github.dexecutor.core.ExecutionResults)) method, as shown below
 
 ```java
 @Test
