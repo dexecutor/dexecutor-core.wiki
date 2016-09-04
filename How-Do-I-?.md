@@ -326,4 +326,4 @@ you have to change the execution engine to InfinispanExecutionEngine, to do that
 	}
 
 ```
-For more details refer [https://github.com/dexecutor/dexecutor-infinispan](this project)
+For more details refer (this project)[https://github.com/dexecutor/dexecutor-infinispan](this project)
