@@ -222,21 +222,21 @@ private static class SleepyTaskProvider implements TaskProvider<String, String> 
 
 ### How do I distribute the execution of tasks using infinispan?
 
-you have to change the execution engine to InfinispanExecutionEngine
+you have to change the execution engine to InfinispanExecutionEngine, to do that follow this steps
 
-Step 1: Add dexecutor-infinispan dependency
+#### Step 1: Add dexecutor-infinispan dependency
 ```xml
-    <dependency>
+  <dependency>
 	<groupId>com.github.dexecutor</groupId>
 	<artifactId>dexecutor-infinispan</artifactId>
 	<version>0.0.1</version>
   </dependency>
 ```
-Step 2: Build the cache manager
+#### Step 2: Build the cache manager
 
-Step 3: Create the distributed Executor service using the cache manager
+#### Step 3: Create the distributed Executor service using the cache manager
 
-Step 4: Use that Distributed Executor Service to construct Distributed execution engine.
+#### Step 4: Use that Distributed Executor Service to construct Distributed execution engine.
 
 ```java
    @Test
