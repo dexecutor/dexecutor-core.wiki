@@ -223,7 +223,7 @@ private static class SleepyTaskProvider implements TaskProvider<String, String> 
 ### How do I distribute the execution of tasks using infinispan?
 
 ```java
-        @Test
+   @Test
 	public void testDistrutedExecutorService() {
 
 		DefaultCacheManager cacheManager = buildCacheManager();
