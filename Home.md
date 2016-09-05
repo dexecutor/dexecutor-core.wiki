@@ -9,7 +9,7 @@ Dexecutor is a very light weight framework to execute dependent/Independent task
 <dependency>
   <groupId>com.github.dexecutor</groupId>
   <artifactId>dexecutor-core</artifactId>
-  <version>1.0.0</version>
+  <version>LATEST_RELEASE</version>
 </dependency>
 ````
 Refer [this](https://maven-badges.herokuapp.com/maven-central/com.github.dexecutor/dexecutor-core) for other options/build tools
