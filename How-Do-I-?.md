@@ -2,16 +2,19 @@
 
 You can create an instance of [Dexecutor](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDependentTasksExecutor.html) simply by providing two instances.
 
-1. [ExecutorService](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ExecutorService.html) : All the tasks would be urn using this concurrent service.
+1. [ExecutorService](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ExecutorService.html) : All the tasks would be run using this concurrent service. This in turn should be passed to [ExecutionEngine](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultExecutionEngine.html)
 2. [TaskProvider](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/TaskProvider.html) : When it comes to task execution, Dexecutor would consult _TaskProvider_ to provide a task to be executed.
 
 Other non mandatory parameters are [Validator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/graph/Validator.html) (Defaults to [CyclicValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/graph/CyclicValidator.html)) and [Traversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/graph/Traversar.html) (Defaults to [LevelOrderTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/graph/LevelOrderTraversar.html))
 
 Here is the code snippet
 ```java
-   private DefaultDependentTasksExecutor<Integer, Integer> newTaskExecutor() {
-		return new DefaultDependentTasksExecutor<Integer, Integer>(newExecutor(), new SleepyTaskProvider());
-	}
+   
+   ExecutorService executorService = newExecutor();
+   ExecutionEngine<Integer, Integer> executionEngine = new DefaultExecutionEngine<>(executorService);
+
+   DefaultDependentTasksExecutor<Integer, Integer> executor = new DefaultDependentTasksExecutor<Integer, Integer>(executionEngine, new SleepyTaskProvider());
+
 
 	private ExecutorService newExecutor() {
 		return Executors.newFixedThreadPool(ThreadPoolUtil.ioIntesivePoolSize());
