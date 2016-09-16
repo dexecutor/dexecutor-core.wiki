@@ -22,7 +22,7 @@ Here is the code snippet
 
 	private static class SleepyTaskProvider implements TaskProvider<Integer, Integer> {
 
-		public Task<Integer, Integer> provid(final Integer id) {
+		public Task<Integer, Integer> provideTask(final Integer id) {
 
 			return new Task<Integer, Integer>() {
 
@@ -192,7 +192,7 @@ private ExecutorService newExecutor() {
 
 private static class SleepyTaskProvider implements TaskProvider<String, String> {
 
-    public Task<String, String> provid(final String id) {
+    public Task<String, String> provideTask(final String id) {
 
         return new Task<String, String>() {
 
