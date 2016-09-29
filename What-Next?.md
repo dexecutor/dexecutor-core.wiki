@@ -1,4 +1,4 @@
 Future plans include
 
-* Distributed Execution Engine ([Infinispan](https://github.com/dexecutor/dexecutor-infinispan), [Ignite](https://github.com/dexecutor/dexecutor-ignite), Zookeeper).
+* Distributed Execution Engine ([Infinispan](https://github.com/dexecutor/dexecutor-infinispan), [Ignite](https://github.com/dexecutor/dexecutor-ignite), Redisson).
 * Build a workflow framework on top of it.
