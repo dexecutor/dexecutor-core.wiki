@@ -182,14 +182,6 @@ public void testDependentTaskExecution() {
 
 }
 
-private DefaultDependentTasksExecutor<String, String> newTaskExecutor() {
-    return new DefaultDependentTasksExecutor<String, String>(newExecutor(), new SleepyTaskProvider());
-}
-
-private ExecutorService newExecutor() {
-    return Executors.newFixedThreadPool(ThreadPoolUtil.ioIntesivePoolSize());
-}
-
 private static class SleepyTaskProvider implements TaskProvider<String, String> {
 
     public Task<String, String> provideTask(final String id) {
