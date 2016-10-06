@@ -44,13 +44,13 @@ Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/a
 
 ```java
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
-
+    //Building
     executor.addDependency(1, 2);
     executor.addDependency(2, 3);
     executor.addDependency(3, 4);
     executor.addDependency(4, 5);
-
-    executor.execute(ExecutionBehavior.TERMINATING);
+    //Execution
+    executor.execute(ExecutionConfig.TERMINATING);
 ```
 The above code would generate the following graph
 
@@ -63,13 +63,13 @@ Which means task#1 would start first, once it finishes task#2 would start, once 
 Use [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addIndependent(T)) method
 ```java
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
-
+    //Building
     executor.addIndependent(1);
     executor.addIndependent(2);
     executor.addIndependent(3);
     executor.addIndependent(4);
-
-    executor.execute(ExecutionBehavior.TERMINATING);
+    //Execution
+    executor.execute(ExecutionConfig.TERMINATING);
 ```
 The above code would generate the following graph
 
@@ -101,7 +101,7 @@ and [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/a
     executor.addDependency(13, 14);
     executor.addIndependent(11);
 
-    executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+    executor.execute(new ExecutionConfig().immediateRetrying(2));
 ```
 
 This would generate the following graph
@@ -126,7 +126,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
                    :
                    :
-    executor.execute(ExecutionBehavior.TERMINATING);
+    executor.execute(ExecutionConfig.TERMINATING);
 
 ```
 
@@ -136,7 +136,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
                    :
                    :
-    executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+    executor.execute(new ExecutionConfig().immediateRetrying(2));
 
 ```
 
@@ -178,7 +178,7 @@ public void testDependentTaskExecution() {
     executor.addDependency("A", "B");
     executor.addIndependent("C");
 
-    executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+    executor.execute(new ExecutionConfig().immediateRetrying(2));
 
 }
 
