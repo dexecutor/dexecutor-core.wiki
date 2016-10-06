@@ -132,7 +132,7 @@ Which would generate the following graph
 
 2. **Tasks execution**
     
-	executor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
+	executor.execute(ExecutionConfig.NON_TERMINATING);
    
 ## Console Output
 
