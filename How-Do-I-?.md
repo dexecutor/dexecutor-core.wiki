@@ -232,7 +232,7 @@ you have to change the execution engine to InfinispanExecutionEngine, to do that
   <dependency>
 	<groupId>com.github.dexecutor</groupId>
 	<artifactId>dexecutor-infinispan</artifactId>
-	<version>0.0.2</version>
+	<version>LATEST_RELEASE</version>
   </dependency>
 ```
 #### Step 2: Build the cache manager
