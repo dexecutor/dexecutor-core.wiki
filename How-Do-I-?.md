@@ -116,7 +116,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
     DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
                    :
                    :
-    executor.execute(ExecutionBehavior.NON_TERMINATING);
+    executor.execute(ExecutionConfig.NON_TERMINATING);
 
 ```
 
