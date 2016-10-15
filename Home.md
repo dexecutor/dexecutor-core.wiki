@@ -18,14 +18,14 @@ Lets take a look at an example, here is the content of `DefaultDependentTasksExe
    
 
 ````
-@Test
+    @Test
 	public void testDependentTaskExecution() {
 
 		ExecutorService executorService = newExecutor();
 		ExecutionEngine<Integer, Integer> executionEngine = new DefaultExecutionEngine<>(executorService);
 
 		try {
-			DefaultDependentTasksExecutor<Integer, Integer> executor = new DefaultDependentTasksExecutor<Integer, Integer>(
+			DefaultDexecutor<Integer, Integer> executor = new DefaultDexecutor<Integer, Integer>(
 					executionEngine, new SleepyTaskProvider());
 
 			executor.addDependency(1, 2);
@@ -45,7 +45,7 @@ Lets take a look at an example, here is the content of `DefaultDependentTasksExe
 
 			executor.execute(ExecutionConfig.NON_TERMINATING);
 			
-			Collection<Node<Integer, Integer>> processedNodesOrder = Deencapsulation.getField(executor, "processedNodes");
+			Collection<Node<Integer, Integer>> processedNodesOrder = TestUtil.processedNodesOrder(executor);
 			assertThat(processedNodesOrder).containsAll(executionOrderExpectedResult());
 			assertThat(processedNodesOrder).size().isEqualTo(14);
 			
