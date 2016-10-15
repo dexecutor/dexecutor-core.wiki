@@ -1,6 +1,6 @@
 ### How do I Create an instance of Dexecutor ?
 
-You can create an instance of [Dexecutor](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDependentTasksExecutor.html) simply by providing two instances.
+You can create an instance of [Dexecutor](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/Dexecutor.html) simply by providing two instances.
 
 1. [ExecutorService](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ExecutorService.html) : All the tasks would be run using this concurrent service. This in turn should be passed to [ExecutionEngine](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultExecutionEngine.html)
 2. [TaskProvider](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/task/TaskProvider.html) : When it comes to task execution, Dexecutor would consult _TaskProvider_ to provide a task to be executed.
@@ -13,7 +13,8 @@ Here is the code snippet
    ExecutorService executorService = newExecutor();
    ExecutionEngine<Integer, Integer> executionEngine = new DefaultExecutionEngine<>(executorService);
 
-   DefaultDependentTasksExecutor<Integer, Integer> executor = new DefaultDependentTasksExecutor<Integer, Integer>(executionEngine, new SleepyTaskProvider());
+   DefaultDexecutor<Integer, Integer> executor = new DefaultDexecutor<Integer, Integer>(
+					executionEngine, new SleepyTaskProvider());
 
 
 	private ExecutorService newExecutor() {
@@ -40,10 +41,10 @@ Here is the code snippet
 ```
 
 ### How do I run tasks sequentially ?
-Use [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addDependency(T,%20T)) method
+Use [Dexecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/Dexecutor.html#addDependency(T,%20T)) method
 
 ```java
-    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
     //Building
     executor.addDependency(1, 2);
     executor.addDependency(2, 3);
@@ -60,9 +61,9 @@ Which means task#1 would start first, once it finishes task#2 would start, once 
 
 ### How do I run tasks Parallelly?
 
-Use [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addIndependent(T)) method
+Use [DefaultDexecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/Dexecutor.html#addIndependent(T)) method
 ```java
-    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
     //Building
     executor.addIndependent(1);
     executor.addIndependent(2);
@@ -79,11 +80,11 @@ Which means tasks #1,#2,#3 and #4 all would run in parallel independently
 
 ### How do I run tasks sequentially/Parallelly?
 
-Use combination of [DependentTasksExecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addIndependent(T)) 
-and [DependentTasksExecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutor.html#addDependency(T,%20T)) methods
+Use combination of [DefaultDexecutor.addIndependent](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/Dexecutor.html#addIndependent(T)) 
+and [DefaultDexecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/Dexecutor.html#addDependency(T,%20T)) methods
 
 ```java
-    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
 
     executor.addDependency(1, 2);
     executor.addDependency(1, 2);
@@ -113,7 +114,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 ### How do I continue on tasks errors?
 
 ```java
-    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
                    :
                    :
     executor.execute(ExecutionConfig.NON_TERMINATING);
@@ -123,7 +124,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 ### How do I stop on task errors?
 
 ```java
-    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
                    :
                    :
     executor.execute(ExecutionConfig.TERMINATING);
@@ -133,7 +134,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 ### How do I retry task execution?
 
 ```java
-    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
                    :
                    :
     executor.execute(new ExecutionConfig().immediateRetrying(2));
@@ -144,7 +145,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 ### How do I print the graph ?
 
 ```java
-    DefaultDependentTasksExecutor<Integer, Integer> executor = newTaskExecutor();
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
                    :
                    :
     StringWriter writer = new StringWriter();
@@ -155,11 +156,11 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### How do I provide custom Validator ?
 
-Set [DependentTasksExecutorConfig.setValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutorConfig.html#setValidator(com.github.dexecutor.core.graph.Validator)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)) to create dexecutor
+Set [DexecutorConfig.setValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DexecutorConfig.html#setValidator(com.github.dexecutor.core.graph.Validator)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)) to create dexecutor
 
 ### How do I provide custom Traversar?
 
-Set [DependentTasksExecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutorConfig.html#setTraversar(com.github.dexecutor.core.graph.Traversar)) with your custom implementation and use this constructor [DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDependentTasksExecutor.html#DefaultDependentTasksExecutor(com.github.dexecutor.core.DependentTasksExecutorConfig)) to create dexecutor
+Set [DependentTasksExecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DependentTasksExecutorConfig.html#setTraversar(com.github.dexecutor.core.graph.Traversar)) with your custom implementation and use this constructor [DefaultDexecutor(com.github.dexecutor.core.DexecutorConfig<T, R>)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDexecutor.html#DefaultDexecutor(com.github.dexecutor.core.ExecutionEngine,%20com.github.dexecutor.core.task.TaskProvider)) to create dexecutor
 
 ### While having retry logic, How do I make sure when to consider errors?
 
