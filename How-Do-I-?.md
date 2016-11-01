@@ -164,11 +164,11 @@ Set [DexecutorConfig.setTraversar](https://dexecutor.github.io/current/apidocs/c
 
 ### While having retry logic, How do I make sure when to consider errors?
 
-Consider [Task.shouldConsiderExecutionError](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/task/Task.html#shouldConsiderExecutionError()) method
+Consider [Task.shouldConsiderExecutionError](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/task/Task.html#shouldConsiderExecutionError--) method
 
 ### How do I execute tasks conditionally based on the result of parent task(s)?
 
-Override [Task.shouldExecute](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/task/Task.html#shouldExecute(com.github.dexecutor.core.task.ExecutionResults)) method, as shown below
+Override [Task.shouldExecute](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/task/Task.html#shouldExecute-com.github.dexecutor.core.task.ExecutionResults-) method, as shown below
 
 ```java
 @Test
