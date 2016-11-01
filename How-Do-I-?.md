@@ -146,11 +146,10 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ```java
     DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
-                   :
-                   :
-    StringWriter writer = new StringWriter();
-    executor.print(writer);
-    System.out.println(writer);  
+		executor.addDependency(1, 2);
+		StringBuilder builder = new StringBuilder();
+		executor.print(new LevelOrderTraversar<Integer, Integer>(), new StringTraversarAction<Integer, Integer>(builder));
+		assertThat(builder.toString(), equalTo("Path #0\n1[] \n2[1] "));
 
 ```
 
