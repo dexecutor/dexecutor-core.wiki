@@ -13,8 +13,8 @@ Here is the code snippet
    ExecutorService executorService = newExecutor();
    ExecutionEngine<Integer, Integer> executionEngine = new DefaultExecutionEngine<>(executorService);
 
-   DefaultDexecutor<Integer, Integer> executor = new DefaultDexecutor<Integer, Integer>(
-					executionEngine, new SleepyTaskProvider());
+   DexecutorConfig<Integer, Integer> config = new DexecutorConfig<>(executorService, new SleepyTaskProvider());
+   DefaultDexecutor<Integer, Integer> executor = new DefaultDexecutor<Integer, Integer>(config);
 
 
 	private ExecutorService newExecutor() {
