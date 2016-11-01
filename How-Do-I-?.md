@@ -156,7 +156,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ### How do I provide custom Validator ?
 
-Set [DexecutorConfig.setValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DexecutorConfig.html#setValidator(com.github.dexecutor.core.graph.Validator)) with your custom implementation and use this constructor [DefaultDexecutor(com.github.dexecutor.core.DexecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDexecutor.html#DefaultDexecutor(com.github.dexecutor.core.ExecutionEngine,%20com.github.dexecutor.core.task.TaskProvider)) to create dexecutor
+Set [DexecutorConfig.setValidator](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DexecutorConfig.html#setValidator-com.github.dexecutor.core.graph.Validator-) with your custom implementation and use this constructor [DefaultDexecutor(com.github.dexecutor.core.DexecutorConfig)](https://dexecutor.github.io/current/apidocs/com/github/dexecutor/core/DefaultDexecutor.html#DefaultDexecutor-com.github.dexecutor.core.DexecutorConfig-) to create dexecutor
 
 ### How do I provide custom Traversar?
 
