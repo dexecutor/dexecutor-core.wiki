@@ -131,7 +131,7 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
 
 ```
 
-### How do I retry task execution?
+### How do I retry (immediately) task execution?
 
 ```java
     DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
@@ -140,6 +140,18 @@ This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishe
     executor.execute(new ExecutionConfig().immediateRetrying(2));
 
 ```
+In the above code retry would happen twice (As 2 is passed as parameter to immediateRetrying method)
+
+### How do I retry (schedule) task execution?
+
+```java
+    DefaultDexecutor<Integer, Integer> executor = newTaskExecutor();
+                   :
+                   :
+    executor.execute(new ExecutionConfig().scheduledRetrying(4, new Duration(1, TimeUnit.NANOSECONDS)));
+```
+In the above code retry would happen four times (As 4 is passed as parameter to scheduledRetryingmethod)
+
 
 
 ### How do I print the graph ?
