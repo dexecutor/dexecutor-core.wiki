@@ -226,6 +226,12 @@ private static class SleepyTaskProvider implements TaskProvider<String, String> 
 
 }
 ```
+### How do I Get Dexecutor execution errors?
+
+```
+ExecutionResults<Integer, Integer> errors = executor.execute(ExecutionConfig.NON_TERMINATING);
+			
+```
 
 ### How do I distribute the execution of tasks using infinispan?
 
