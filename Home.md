@@ -104,7 +104,7 @@ As can be seen above, `Dexecutor` requires two things
 1. Instance of `ExecutorService` :  API would use this Service to schedule tasks
 2. Instance of `TaskProvider` :  API represents graph using just the basic information (could be task id), it consults the `TaskProvider` to provide the task when it comes to actual execution.
 
-##There are two phases
+## There are two phases
 
 1. **Graph construction**: When you say `executor.addDependency(1, 2)` it means tasks `1` should finish before task `2`can start, `executor.addIndependent(11)` means as of now `11` does not depended on other nodes, but later time dependency to it can be added.
 
