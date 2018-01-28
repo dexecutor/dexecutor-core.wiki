@@ -226,6 +226,18 @@ private static class SleepyTaskProvider implements TaskProvider<String, String> 
 
 }
 ```
+### How do I Get Notified of task executions ?
+Use `com.github.dexecutor.core.ExecutionListener`
+
+Here is how you can do it
+
+```
+DexecutorConfig<Integer, Integer> config = new DexecutorConfig<>(executorService, new SleepyTaskProvider());
+config.setExecutionListener(newTaskExecutionListener());
+DefaultDexecutor<Integer, Integer> executor = new DefaultDexecutor<Integer, Integer>(config);
+
+```
+
 ### How do I Get Dexecutor execution errors?
 
 ```
