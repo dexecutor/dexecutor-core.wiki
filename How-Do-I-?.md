@@ -185,7 +185,7 @@ Override [Task.shouldExecute](https://dexecutor.github.io/current/apidocs/com/gi
 @Test
 public void testDependentTaskExecution() {
 
-    DefaultDependentTasksExecutor<String, String> executor = newTaskExecutor();
+    DefaultDexecutor<String, String> = newTaskExecutor();
 
     executor.addDependency("A", "B");
     executor.addIndependent("C");
