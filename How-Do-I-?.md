@@ -107,7 +107,7 @@ and [DefaultDexecutor.addDependency](https://dexecutor.github.io/current/apidocs
 
 This would generate the following graph
 
-[![dexecutor-graph.png](https://s6.postimg.org/7wubu6fpt/dexecutor_graph.png)](https://postimg.org/image/9onap2z2l/)
+[![dexecutor-graph.png](https://i.postimg.cc/hvNb71hM/dexecutor-graph.png)](https://i.postimg.cc/hvNb71hM/dexecutor-graph.png)
 
 This means tasks # 1 , 12 and 11 would run in parallel, once one of them finishes its dependent tasks would kick off, for  example once task#1 finishes, its dependent tasks #2 and  #3 would kick off
 
