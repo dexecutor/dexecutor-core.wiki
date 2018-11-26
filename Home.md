@@ -126,7 +126,7 @@ As can be seen above, `Dexecutor` requires two things
 ```
 Which would generate the following graph
 
-[![dexecutor-graph.png](https://s6.postimg.org/7wubu6fpt/dexecutor_graph.png)](https://postimg.org/image/9onap2z2l/)
+[![dexecutor-graph.png](https://postimg.cc/gLHyDBWN)](https://postimg.org/image/9onap2z2l/)
 
 2. **Tasks execution**
     
