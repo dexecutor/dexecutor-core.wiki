@@ -37,8 +37,8 @@ Clients would be directly/indirectly interacting with this components through De
 [![Dexecutor Level One](https://i.postimg.cc/vTpVV41s/dexecutor-level-one.png)](https://i.postimg.cc/vTpVV41s/dexecutor-level-one.png)
 
 Here is simplified process
-[dexecutor-level-one.png](https://postimg.cc/0K0jg2dW)
+[dexecutor-level-one.png](https://i.postimg.cc/Kjd08vxK/Dexecutor-Sequence-I.png)
 
 Here is little more detailed one
 
-[![Dexecutor Sequence II.png](https://s6.postimg.org/xynmm3i8h/Dexecutor_Sequence_II.png)](https://postimg.org/image/x94u9qhot/)
+[![Dexecutor Sequence II.png](https://i.postimg.cc/RhkzxBYd/Dexecutor-Sequence-II.png)](https://i.postimg.cc/RhkzxBYd/Dexecutor-Sequence-II.png)
