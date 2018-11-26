@@ -55,7 +55,7 @@ Use [Dexecutor.addDependency](https://dexecutor.github.io/current/apidocs/com/gi
 ```
 The above code would generate the following graph
 
-[![dexecutor-sequential-graph.png](https://s6.postimg.org/mq8zexngx/dexecutor_sequential_graph.png)](https://postimg.org/image/nfrrrao0d/)
+[![dexecutor-sequential-graph.png](https://i.postimg.cc/J0SCFvd8/dexecutor-sequential-graph.png)](https://i.postimg.cc/J0SCFvd8/dexecutor-sequential-graph.png)
 
 Which means task#1 would start first, once it finishes task#2 would start, once it finishes task#3 would start and so on...
 
