@@ -271,6 +271,8 @@ Here is the [Sample code](https://github.com/dexecutor/dexecutor-infinispan/blob
 Just call `this.getResult(id)` from within a task
 Refer [this](https://github.com/dexecutor/dexecutor-core/blob/ac620ce494b7c7f1be6b36943a78b9e755d14f25/src/test/java/com/github/dexecutor/core/DexecutorRecoveringTest.java#L95)   as an example
 
+### Spring support
 
+Refer [this](https://github.com/dexecutor/dexecutor-spring-example) for spring support
 
 
