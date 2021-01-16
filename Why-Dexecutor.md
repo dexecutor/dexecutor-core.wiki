@@ -10,3 +10,4 @@
 * Available in maven central
 * Good amount of documentation
 * Distribute Execution Supported
+* Spring suppport
