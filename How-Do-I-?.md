@@ -278,6 +278,7 @@ Refer [this](https://github.com/dexecutor/dexecutor-spring-example) for spring s
 ### Timeout Support
 
 Refer [this](https://github.com/dexecutor/dexecutor-core/blob/master/src/test/java/com/github/dexecutor/core/DexecutorTimeoutTest.java) example
+
 Basically override the `getTimeout` method of `Task`
 
 ````
