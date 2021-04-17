@@ -275,4 +275,17 @@ Refer [this](https://github.com/dexecutor/dexecutor-core/blob/ac620ce494b7c7f1be
 
 Refer [this](https://github.com/dexecutor/dexecutor-spring-example) for spring support
 
+### Timeout Support
+
+Refer [this](https://github.com/dexecutor/dexecutor-core/blob/master/src/test/java/com/github/dexecutor/core/DexecutorTimeoutTest.java) example
+Basically override the `getTimeout` method of `Task`
+
+````
+  @Override
+  public Duration getTimeout() {
+     return Duration.ofMillis(1);
+  }
+
+````
+
 
