@@ -289,4 +289,22 @@ Basically override the `getTimeout` method of `Task`
 
 ````
 
+And honor the interrupt signal
+
+Future.cancel(...) delivers an interrupt signal to the thread asking it to stop. You must ensure that your tasks respect the interrupt signals
+e.g. checks for Thread.currentThread().isInterrupted() at regular intervals.
+
+````
+for (int i = 2; i <= 8000; i++) {
+						// Future.cancel(...) delivers an interrupt signal to the thread asking it to stop. 
+						// You must ensure that your tasks respect the interrupt signals
+						// e.g. checks for Thread.currentThread().isInterrupted() at regular intervals.
+						if (Thread.currentThread().isInterrupted()) {
+							logger.warn("Task #{} Interrupted, returning.....", id);
+							break ;
+						}
+						factValue = factValue.multiply(BigInteger.valueOf(i));
+					}
+````
+
 
