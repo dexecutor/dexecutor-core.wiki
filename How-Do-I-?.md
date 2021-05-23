@@ -295,3 +295,9 @@ Future.cancel(...) delivers an interrupt signal to the thread asking it to stop.
 e.g. checks for Thread.currentThread().isInterrupted() at regular intervals.
 
 Here is an [example](https://github.com/dexecutor/dexecutor-core/blob/master/src/test/java/com/github/dexecutor/core/DexecutorTimeoutTest.java#L139)
+
+### Pause And Resume Support
+
+Here is an [Example](https://github.com/dexecutor/dexecutor-core/blob/master/src/test/java/com/github/dexecutor/core/DexecutorPauseAndRecover.java)
+
+
